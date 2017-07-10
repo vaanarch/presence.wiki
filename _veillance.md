@@ -1,0 +1,1 @@
+The project takes an image or several images about an event as an input and outputs a graphical or verbal description.
